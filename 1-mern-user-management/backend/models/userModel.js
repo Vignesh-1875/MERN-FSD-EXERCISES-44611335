@@ -1,7 +1,6 @@
 
 const mongoose = require("mongoose");
 
-// Create User Schema
 const userSchema = new mongoose.Schema({
 
     // User Name
@@ -11,7 +10,6 @@ const userSchema = new mongoose.Schema({
         trim: true
     },
 
-    // User Email
     email: {
         type: String,
         required: true,

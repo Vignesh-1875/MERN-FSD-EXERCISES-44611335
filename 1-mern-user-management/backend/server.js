@@ -34,3 +34,6 @@ startServer().catch((error) => {
     console.error("Server startup failed:", error.message);
     process.exitCode = 1;
 });
+app.get('/api/users', (req, res) => {
+  res.json({ message: 'Users API working' });
+});

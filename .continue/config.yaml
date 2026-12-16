@@ -1,0 +1,41 @@
+name: Main Config
+version: 1.0.0
+schema: v1
+models: [
+    {
+      "name": "Llama 3.1 8B",
+      "provider": "ollama",
+      "model": "llama3",
+      "roles": ["chat", "edit", "apply"]
+    },
+    {
+      "name": "Qwen2.5-Coder 1.5B",
+      "provider": "ollama",
+      "model": "qwen2.5-coder:1.5b-base",
+      "roles": ["autocomplete"]
+    },
+    {
+      "name": "Nomic Embed",
+      "provider": "ollama",
+      "model": "nomic-embed-text:latest",
+      "roles": ["embed"]
+    },
+    {
+      "name": "Llama 3 (General Chat)",
+      "provider": "ollama",
+      "model": "llama3",
+      "context_length": 4096
+    },
+    {
+      "name": "Mistral (Fast & Lightweight)",
+      "provider": "ollama",
+      "model": "mistral",
+      "context_length": 4096
+    },
+    {
+      "name": "CodeLlama (Coding Assistant)",
+      "provider": "ollama",
+      "model": "codellama",
+      "context_length": 8192
+    }
+  ]

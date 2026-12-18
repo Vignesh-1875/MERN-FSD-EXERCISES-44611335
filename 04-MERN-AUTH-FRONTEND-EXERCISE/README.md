@@ -6,17 +6,18 @@ the current public user profile in memory.
 
 ## Run locally
 
-1. Start the Exercise 3 backend on port `5000`.
-2. Install and start this frontend:
+1. Install and start this frontend:
 
    ```powershell
    npm install
    npm run dev
    ```
 
-Vite forwards `/api` requests to `http://localhost:5000`. To use another backend
-during local development, set `VITE_API_PROXY_TARGET` in a local `.env` file.
-Do not include secrets in frontend environment variables.
+Vite forwards `/api` requests to the configured backend. It uses
+`VITE_API_PROXY_TARGET` first, then `VITE_API_URL`, and falls back to
+`http://localhost:5000`. The local `.env` file points to the deployed Exercise 3
+backend. `.env` files are ignored by Git; do not put credentials or other secrets
+in frontend environment variables.
 
 ## Features
 
@@ -29,17 +30,8 @@ Do not include secrets in frontend environment variables.
 
 ## Vercel
 
-`vercel.json` sends `/api/*` to the Render backend before applying the SPA fallback.
-No Render URL was present in the repository when this frontend was created, so the
-rewrite currently contains `YOUR-BACKEND`. Replace it with the deployed backend's
-Render hostname before deploying, for example:
-
-```json
-{
-  "source": "/api/:path*",
-  "destination": "https://your-service.onrender.com/api/:path*"
-}
-```
+`vercel.json` sends `/api/*` to the Exercise 3 Render backend before applying the
+SPA fallback.
 
 The backend must be served over HTTPS in production so its secure, HTTP-only auth
 cookie remains protected.

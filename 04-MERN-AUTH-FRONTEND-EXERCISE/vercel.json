@@ -2,7 +2,7 @@
   "rewrites": [
     {
       "source": "/api/:path*",
-      "destination": "https://YOUR-BACKEND.onrender.com/api/:path*"
+      "destination": "https://mern-fsd-exercises-44611335.onrender.com/api/:path*"
     },
     {
       "source": "/(.*)",

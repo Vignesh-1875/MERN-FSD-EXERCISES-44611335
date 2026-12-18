@@ -1,9 +1,0 @@
-{
-  "models": [
-    {
-      "name": "Mistral Local",
-      "provider": "ollama",
-      "model": "mistral"
-    }
-  ]
-}

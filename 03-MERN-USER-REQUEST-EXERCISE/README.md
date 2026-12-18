@@ -38,4 +38,6 @@ Never commit `.env` or `node_modules`.
 | GET | `/api/users`, `/api/users/:id`, `/api/users/:id/requests` | ADMIN |
 | DELETE | `/api/users/:id` | ADMIN; deletes that user's requests too |
 
+Backend URL on render : https://mern-fsd-exercises-44611335.onrender.com
+
 Requests reference users by ObjectId and populate only safe user fields. Request owners and reviewers come from the authenticated user, never from client-supplied fields.

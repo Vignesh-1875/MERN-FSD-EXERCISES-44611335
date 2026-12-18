@@ -44,3 +44,4 @@ npm run lint
 npm run build
 npm audit
 ```
+frontend url on vercel : https://mern-fsd-exercises-44611335.vercel.app

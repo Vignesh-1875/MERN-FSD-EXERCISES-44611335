@@ -1,9 +1,13 @@
 export function getApiErrorMessage(error) {
+  if ([502, 503, 504].includes(error.response?.status)) {
+    return "Cannot reach the server";
+  }
+
   return (
     error.response?.data?.message ||
     (error.response
       ? "The request could not be completed."
-      : "Unable to reach the server. Check your connection and try again.")
+      : "Cannot reach the server")
   );
 }
 

@@ -35,9 +35,7 @@ export function AuthLayout({ title, subtitle, children, sessionError }) {
         <h1>{title}</h1>
         <p className="muted">{subtitle}</p>
         {sessionError && (
-          <FormError
-            message={`Unable to restore your session: ${sessionError}`}
-          />
+          <FormError message={sessionError} />
         )}
         {children}
       </section>

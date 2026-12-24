@@ -51,7 +51,7 @@ function DashboardPage() {
 
       <section className="dashboard-content">
         <p className="eyebrow">YOUR ACCOUNT</p>
-        <h1>{user.role === "ADMIN" ? "Admin Dashboard" : "User Dashboard"}</h1>
+        <h1>Customer Dashboard</h1>
         <p className="muted">You’re signed in and your profile is up to date.</p>
 
         <FormError message={error} />

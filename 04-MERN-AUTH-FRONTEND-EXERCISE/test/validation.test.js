@@ -4,6 +4,15 @@ import {
   validateLogin,
   validateRegistration,
 } from "../src/utils/validation.js";
+import { getApiErrorMessage } from "../src/utils/apiErrors.js";
+
+test("API errors identify an unreachable server", () => {
+  assert.equal(getApiErrorMessage(new Error("Network Error")), "Cannot reach the server");
+  assert.equal(
+    getApiErrorMessage({ response: { status: 502 } }),
+    "Cannot reach the server",
+  );
+});
 
 test("login validation rejects missing and malformed credentials", () => {
   assert.deepEqual(validateLogin({ email: "", password: "" }), {

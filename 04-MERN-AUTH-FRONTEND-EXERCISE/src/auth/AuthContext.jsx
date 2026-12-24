@@ -46,7 +46,9 @@ export function AuthProvider({ children }) {
 
         setUser(null);
         setStatus("guest");
-        if (error.response?.status !== 401) {
+        if (error.response?.status === 401) {
+          setSessionError("Session expired");
+        } else {
           setSessionError(getApiErrorMessage(error));
         }
       }
